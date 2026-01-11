@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Default (Midnight Purple/Blue) - Existing */
+  --color-primary-50: #f0f9ff;
+  --color-primary-100: #e0f2fe;
+  --color-primary-200: #bae6fd;
+  --color-primary-300: #7dd3fc;
+  --color-primary-400: #38bdf8;
+  --color-primary-500: #0ea5e9;
+  --color-primary-600: #0284c7;
+  --color-primary-700: #0369a1;
+  --color-primary-800: #075985;
+  --color-primary-900: #0c4a6e;
+
+  --color-bg: #121212;
+  --color-surface: #1E1E1E;
+  --color-border: #333333;
+}
+
+[data-theme='ocean'] {
+  --color-primary-400: #22d3ee;
+  /* Cyan */
+  --color-primary-500: #06b6d4;
+  --color-primary-600: #0891b2;
+
+  --color-bg: #0f172a;
+  /* Slate 900 */
+  --color-surface: #1e293b;
+  /* Slate 800 */
+  --color-border: #334155;
+}
+
+[data-theme='sunset'] {
+  --color-primary-400: #fb7185;
+  /* Rose */
+  --color-primary-500: #f43f5e;
+  --color-primary-600: #e11d48;
+
+  --color-bg: #2b0a0d;
+  /* Dark Rose */
+  --color-surface: #4c0519;
+  /* Rose 950 */
+  --color-border: #881337;
+}
+
+[data-theme='forest'] {
+  --color-primary-400: #4ade80;
+  /* Green */
+  --color-primary-500: #22c55e;
+  --color-primary-600: #16a34a;
+
+  --color-bg: #052e16;
+  /* Green 950 */
+  --color-surface: #14532d;
+  /* Green 900 */
+  --color-border: #166534;
+}
+
+/* Base layer removed to avoid @apply errors */
+
+/* Custom Scrollbar for "Android" feel in containers */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
